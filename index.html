@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humormômetro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- conteudo principal -->
+    <main class="container">
+        <h1>Como você está se sentindo hoje?</h1>
+
+        <!-- Campo de seleção do humor -->
+         <select  id="humor">
+            <option value="">Selecione</option>
+            <option value="feliz">😁 Feliz</option>
+            <option value="neutro">😑 Neutro</option>
+            <option value="triste">😢 Triste</option>
+         </select>
+
+         <button id="btnMostrar">Mostrar Mensagem</button>
+
+         <!-- espaço para mostrar mensagem -->
+          <p id="mensagem"></p>
+    </main>
+
+    <!-- sempre será a ultima tag  -->
+    <script src="./script.js"></script>
+</body>
+</html>
